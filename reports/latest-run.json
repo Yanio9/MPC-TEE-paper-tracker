@@ -1,7 +1,9 @@
 {
   "backfill": false,
   "enrichment_errors": [],
-  "failed_sources": [],
+  "failed_sources": [
+    "dblp"
+  ],
   "pending": 0,
   "publication_only": true,
   "refresh": false,
@@ -11,13 +13,9 @@
       "status": "disabled"
     },
     "dblp": {
-      "baseline": false,
-      "matched": 731,
-      "new": 0,
-      "received": 993,
-      "since": "2026-11-24",
-      "status": "ok",
-      "until": "2026-11-28"
+      "message": "dblp: expected API data, received HTTP 502 HTML/challenge page",
+      "received_before_failure": 0,
+      "status": "error"
     },
     "eprint": {
       "message": "仅收录正式发表论文；预印本独立抓取已关闭",
@@ -25,6 +23,6 @@
     }
   },
   "start_year": 2020,
-  "started_at": "2026-11-28T08:57:05+00:00",
+  "started_at": "2026-11-29T08:49:38+00:00",
   "total_papers": 728
 }
