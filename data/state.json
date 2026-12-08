@@ -1,8 +1,5 @@
 {
-  "pending": [
-    "487c3837a43d14fc7ffb",
-    "55fcf496697280b731dd"
-  ],
+  "pending": [],
   "schema_version": 1,
   "sources": {
     "dblp": {
