@@ -2,11 +2,11 @@
 
 [仓库首页](README.md) · [运行与收录说明](GUIDE.md)
 
-共 **728** 篇去重论文，均已关联会议或期刊发表记录。
+共 **730** 篇去重论文，均已关联会议或期刊发表记录。
 
 按会议、期刊分组，组内按年份倒序；MPC / TEE 为方向标签。已发表论文附带的 arXiv / ePrint 链接作为全文入口保留。
 
-**会议与期刊**：[CRYPTO（75）](#venue-crypto) · [EUROCRYPT（75）](#venue-eurocrypt) · [ASIACRYPT（46）](#venue-asiacrypt) · [TCC（64）](#venue-tcc) · [PKC（15）](#venue-pkc) · [Journal of Cryptology（29）](#venue-journal-of-cryptology) · [TCHES（11）](#venue-tches) · [IEEE S&amp;P（43）](#venue-ieee-s-p) · [ACM CCS（47）](#venue-acm-ccs) · [USENIX Security（74）](#venue-usenix-security) · [NDSS（25）](#venue-ndss) · [PoPETs（34）](#venue-popets) · [TIFS（54）](#venue-tifs) · [TDSC（57）](#venue-tdsc) · [OSDI（5）](#venue-osdi) · [SOSP（2）](#venue-sosp) · [EuroSys（8）](#venue-eurosys) · [NSDI（2）](#venue-nsdi) · [ISCA（7）](#venue-isca) · [MICRO（5）](#venue-micro) · [HPCA（3）](#venue-hpca) · [ASPLOS（11）](#venue-asplos) · [SIGMOD（3）](#venue-sigmod) · [PACMMOD / SIGMOD（3）](#venue-pacmmod-sigmod) · [PVLDB（6）](#venue-pvldb) · [ICDE（3）](#venue-icde) · [TPDS（3）](#venue-tpds) · [FOCS（4）](#venue-focs) · [STOC（4）](#venue-stoc) · [ICML（4）](#venue-icml) · [NeurIPS（4）](#venue-neurips) · [ICLR（2）](#venue-iclr)
+**会议与期刊**：[CRYPTO（75）](#venue-crypto) · [EUROCRYPT（74）](#venue-eurocrypt) · [ASIACRYPT（46）](#venue-asiacrypt) · [TCC（64）](#venue-tcc) · [PKC（15）](#venue-pkc) · [Journal of Cryptology（30）](#venue-journal-of-cryptology) · [TCHES（11）](#venue-tches) · [IEEE S&amp;P（43）](#venue-ieee-s-p) · [ACM CCS（47）](#venue-acm-ccs) · [USENIX Security（74）](#venue-usenix-security) · [NDSS（25）](#venue-ndss) · [PoPETs（34）](#venue-popets) · [TIFS（56）](#venue-tifs) · [TDSC（57）](#venue-tdsc) · [OSDI（5）](#venue-osdi) · [SOSP（2）](#venue-sosp) · [EuroSys（8）](#venue-eurosys) · [NSDI（2）](#venue-nsdi) · [ISCA（7）](#venue-isca) · [MICRO（5）](#venue-micro) · [HPCA（3）](#venue-hpca) · [ASPLOS（11）](#venue-asplos) · [SIGMOD（3）](#venue-sigmod) · [PACMMOD / SIGMOD（3）](#venue-pacmmod-sigmod) · [PVLDB（6）](#venue-pvldb) · [ICDE（3）](#venue-icde) · [TPDS（3）](#venue-tpds) · [FOCS（4）](#venue-focs) · [STOC（4）](#venue-stoc) · [ICML（4）](#venue-icml) · [NeurIPS（4）](#venue-neurips) · [ICLR（2）](#venue-iclr)
 
 <a id="venue-crypto"></a>
 
@@ -92,7 +92,7 @@
 
 <a id="venue-eurocrypt"></a>
 
-## EUROCRYPT（75）
+## EUROCRYPT（74）
 
 | 论文标题 | 会议 / 期刊 / 来源 | 年份 | 方向 | 资源链接 |
 |---|---|---|---|---|
@@ -137,7 +137,6 @@
 | Reverse Firewalls for Oblivious Transfer Extension and Applications to Zero-Knowledge. | EUROCRYPT | 2023 | MPC | [论文](https://doi.org/10.1007/978-3-031-30545-0_9) · [ePrint](https://eprint.iacr.org/2022/1535) |
 | Oblivious Transfer with Constant Computational Overhead. | EUROCRYPT | 2023 | MPC | [论文](https://doi.org/10.1007/978-3-031-30545-0_10) · [ePrint](https://eprint.iacr.org/2023/817) |
 | Endemic Oblivious Transfer via Random Oracles, Revisited. | EUROCRYPT | 2023 | MPC | [论文](https://doi.org/10.1007/978-3-031-30545-0_11) · [ePrint](https://eprint.iacr.org/2022/1525) |
-| Detect, Pack and Batch: Perfectly-Secure MPC with Linear Communication and Constant Expected Time. | EUROCRYPT | 2023 | MPC | [论文](https://doi.org/10.1007/978-3-031-30617-4_9) · [ePrint](https://eprint.iacr.org/2023/557) |
 | Constrained Pseudorandom Functions from Homomorphic Secret Sharing. | EUROCRYPT | 2023 | MPC | [论文](https://doi.org/10.1007/978-3-031-30620-4_7) · [ePrint](https://eprint.iacr.org/2023/387) |
 | A New Framework for Quantum Oblivious Transfer. | EUROCRYPT | 2023 | MPC | [论文](https://doi.org/10.1007/978-3-031-30545-0_13) · [arXiv](https://arxiv.org/abs/2209.04520) · [ePrint](https://eprint.iacr.org/2022/1191) |
 | Secure Multiparty Computation with Sublinear Preprocessing. | EUROCRYPT | 2022 | MPC | [论文](https://doi.org/10.1007/978-3-031-06944-4_15) |
@@ -320,10 +319,11 @@
 
 <a id="venue-journal-of-cryptology"></a>
 
-## Journal of Cryptology（29）
+## Journal of Cryptology（30）
 
 | 论文标题 | 会议 / 期刊 / 来源 | 年份 | 方向 | 资源链接 |
 |---|---|---|---|---|
+| Detect, Pack and Batch: Perfectly Secure MPC with Linear Communication and Constant Expected Time. | EUROCRYPT / Journal of Cryptology | 2027 | MPC | [论文](https://doi.org/10.1007/978-3-031-30617-4_9) · [论文](https://doi.org/10.1007/S00145-026-09591-8) · [ePrint](https://eprint.iacr.org/2023/557) |
 | Universally Composable Almost-Everywhere Secure Computation. | Journal of Cryptology | 2026 | MPC | [论文](https://doi.org/10.1007/S00145-025-09565-2) · [ePrint](https://eprint.iacr.org/2021/1398) |
 | Protecting Distributed Primitives Against Leakage: Equivocal Secret Sharing and more. | Journal of Cryptology | 2025 | MPC | [论文](https://doi.org/10.1007/S00145-024-09524-3) · [ePrint](https://eprint.iacr.org/2022/497) |
 | Improved Universal Thresholdizer from Iterative Shamir Secret Sharing. | Journal of Cryptology | 2025 | MPC | [论文](https://doi.org/10.1007/S00145-024-09536-Z) · [ePrint](https://eprint.iacr.org/2023/545) |
@@ -632,7 +632,7 @@
 
 <a id="venue-tifs"></a>
 
-## TIFS（54）
+## TIFS（56）
 
 | 论文标题 | 会议 / 期刊 / 来源 | 年份 | 方向 | 资源链接 |
 |---|---|---|---|---|
@@ -641,6 +641,7 @@
 | TrustSearch: Toward Secure and Efficient Reverse Image Search via SGX. | TIFS | 2026 | TEE | [论文](https://doi.org/10.1109/TIFS.2026.3696201) |
 | Secure Computation Over Gaussian Multiple-Access Wiretap Channels With Feedback. | TIFS | 2026 | MPC | [论文](https://doi.org/10.1109/TIFS.2026.3715114) |
 | Secret Sharing Schemes From Correlated Random Variables and Rate-Limited Public Communication. | TIFS | 2026 | MPC | [论文](https://doi.org/10.1109/TIFS.2026.3657030) · [arXiv](https://arxiv.org/abs/2505.04076) |
+| Publicly Verifiable Homomorphic Secret Sharing With Context and Result Hiding. | TIFS | 2026 | MPC | [论文](https://doi.org/10.1109/TIFS.2026.3744639) |
 | Practical Private Set Operation via Secret Sharing for Lightweight Clients. | TIFS | 2026 | MPC | [论文](https://doi.org/10.1109/TIFS.2026.3684841) |
 | Optimal Access Structure Partition Methods for Image Secret Sharing. | TIFS | 2026 | MPC | [论文](https://doi.org/10.1109/TIFS.2025.3645631) |
 | On the Attribute Hiding Security of Privacy Preserving Secret-Sharing-Based Outsourced Decision Tree Classification. | TIFS | 2026 | MPC | [论文](https://doi.org/10.1109/TIFS.2026.3714143) |
@@ -649,6 +650,7 @@
 | DisT-FL: Enhancing Security for TEE-Based Aggregation in Federated Learning. | TIFS | 2026 | TEE | [论文](https://doi.org/10.1109/TIFS.2026.3715108) · [arXiv](https://arxiv.org/abs/2606.04899) |
 | DMPF-PSI: Enabling High-Frequency Updatable Private Set Intersection on Dynamic Data. | TIFS | 2026 | MPC | [论文](https://doi.org/10.1109/TIFS.2026.3705330) |
 | Cryptanalysis of "Multi-Party Private Set Intersection With One-Round Online Interaction". | TIFS | 2026 | MPC | [论文](https://doi.org/10.1109/TIFS.2026.3666890) |
+| Comments on "Dual-Cloud Multi-Secret Sharing Architecture for Privacy Preserving Persistent Computation". | TIFS | 2026 | MPC | [论文](https://doi.org/10.1109/TIFS.2026.3744606) |
 | CROSS-TEE: A Distributed Trusted Execution Environment Architecture for Cross-Module Automotive Security. | TIFS | 2026 | TEE | [论文](https://doi.org/10.1109/TIFS.2026.3714115) |
 | Multi-Party Private Set Intersection With One-Round Online Interaction. | TIFS | 2025 | MPC | [论文](https://doi.org/10.1109/TIFS.2025.3574993) |
 | More Granular, Less Trust: Enforcing Intra-Process Isolation With Arm CCA in an Untrusted Management Environment. | TIFS | 2025 | TEE | [论文](https://doi.org/10.1109/TIFS.2025.3634981) · [arXiv](https://arxiv.org/abs/2608.20584) |

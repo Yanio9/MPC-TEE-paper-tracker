@@ -2,7 +2,7 @@
   "backfill": false,
   "enrichment_errors": [],
   "failed_sources": [],
-  "pending": 0,
+  "pending": 2,
   "publication_only": true,
   "refresh": false,
   "sources": {
@@ -12,12 +12,12 @@
     },
     "dblp": {
       "baseline": false,
-      "matched": 731,
-      "new": 0,
-      "received": 993,
-      "since": "2026-12-03",
+      "matched": 734,
+      "new": 2,
+      "received": 996,
+      "since": "2026-12-04",
       "status": "ok",
-      "until": "2026-12-07"
+      "until": "2026-12-08"
     },
     "eprint": {
       "message": "仅收录正式发表论文；预印本独立抓取已关闭",
@@ -25,6 +25,6 @@
     }
   },
   "start_year": 2020,
-  "started_at": "2026-12-07T09:53:40+00:00",
-  "total_papers": 728
+  "started_at": "2026-12-08T11:54:04+00:00",
+  "total_papers": 730
 }
