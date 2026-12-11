@@ -230,19 +230,19 @@
 
 | 论文标题 | 会议 / 期刊 / 来源 | 年份 | 方向 | 资源链接 |
 |---|---|---|---|---|
-| New Imperfect High Threshold and Slice Secret Sharing Schemes. | TCC | 2027 | MPC | [论文](https://doi.org/10.1007/978-3-032-43588-0_2) |
-| More from Less: Composable General Multi-party Computation with Global Public Verifiability from a Single Enclave Only. | TCC | 2027 | MPC | [论文](https://doi.org/10.1007/978-3-032-43630-6_11) |
-| Ideal Secret Sharing Schemes over Small Domains. | TCC | 2027 | MPC | [论文](https://doi.org/10.1007/978-3-032-43588-0_1) |
-| Deniable Secret Sharing: Towards Practical Faking. | TCC | 2027 | MPC | [论文](https://doi.org/10.1007/978-3-032-43588-0_3) |
-| Constant-Round MPC Protocols with Fall-Back Security. | TCC | 2027 | MPC | [论文](https://doi.org/10.1007/978-3-032-43617-7_1) |
-| A Low-Communication Garbled RAM from Homomorphic Secret Sharing. | TCC | 2027 | MPC | [论文](https://doi.org/10.1007/978-3-032-43588-0_11) |
-| (Im)possibility of Asynchronous MPC with Honest Majority over Blockchains. | TCC | 2027 | MPC | [论文](https://doi.org/10.1007/978-3-032-43617-7_4) |
 | Simplified PIR and CDS Protocols and Improved Linear Secret-Sharing Schemes. | TCC | 2026 | MPC | [论文](https://doi.org/10.1007/978-3-032-12293-3_12) · [ePrint](https://eprint.iacr.org/2024/1599) |
 | Pseudorandom Correlation Functions for Garbled Circuits. | TCC | 2026 | MPC | [论文](https://doi.org/10.1007/978-3-032-12293-3_15) · [ePrint](https://eprint.iacr.org/2025/2325) |
 | Polynomial Secret Sharing Schemes and Algebraic Matroids. | TCC | 2026 | MPC | [论文](https://doi.org/10.1007/978-3-032-12293-3_14) · [ePrint](https://eprint.iacr.org/2025/368) |
+| New Imperfect High Threshold and Slice Secret Sharing Schemes. | TCC | 2026 | MPC | [论文](https://doi.org/10.1007/978-3-032-43588-0_2) |
 | Multiparty Homomorphic Secret Sharing and More from LPN and MQ. | TCC | 2026 | MPC | [论文](https://doi.org/10.1007/978-3-032-12293-3_16) · [ePrint](https://eprint.iacr.org/2025/966) |
+| More from Less: Composable General Multi-party Computation with Global Public Verifiability from a Single Enclave Only. | TCC | 2026 | MPC | [论文](https://doi.org/10.1007/978-3-032-43630-6_11) |
+| Ideal Secret Sharing Schemes over Small Domains. | TCC | 2026 | MPC | [论文](https://doi.org/10.1007/978-3-032-43588-0_1) |
 | Honest Majority Constant-Round MPC with Linear Communication from One-Way Functions. | TCC | 2026 | MPC | [论文](https://doi.org/10.1007/978-3-032-12287-2_1) · [ePrint](https://eprint.iacr.org/2025/1676) |
+| Deniable Secret Sharing: Towards Practical Faking. | TCC | 2026 | MPC | [论文](https://doi.org/10.1007/978-3-032-43588-0_3) |
 | Deniable Secret Sharing. | TCC | 2026 | MPC | [论文](https://doi.org/10.1007/978-3-032-12293-3_13) · [ePrint](https://eprint.iacr.org/2025/525) |
+| Constant-Round MPC Protocols with Fall-Back Security. | TCC | 2026 | MPC | [论文](https://doi.org/10.1007/978-3-032-43617-7_1) |
+| A Low-Communication Garbled RAM from Homomorphic Secret Sharing. | TCC | 2026 | MPC | [论文](https://doi.org/10.1007/978-3-032-43588-0_11) |
+| (Im)possibility of Asynchronous MPC with Honest Majority over Blockchains. | TCC | 2026 | MPC | [论文](https://doi.org/10.1007/978-3-032-43617-7_4) |
 | Split-State Non-malleable Codes and Secret Sharing Schemes for Quantum Messages. | TCC | 2025 | MPC | [论文](https://doi.org/10.1007/978-3-031-78017-2_3) · [arXiv](https://arxiv.org/abs/2308.06466) · [ePrint](https://eprint.iacr.org/2024/335) |
 | Secure Computation with Parallel Calls to 2-Ary Functions. | TCC | 2025 | MPC | [论文](https://doi.org/10.1007/978-3-031-78023-3_8) · [ePrint](https://eprint.iacr.org/2024/1701) |
 | Secret-Sharing Schemes for High Slices. | TCC | 2025 | MPC | [论文](https://doi.org/10.1007/978-3-031-78023-3_19) · [ePrint](https://eprint.iacr.org/2024/602) |
