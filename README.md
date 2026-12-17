@@ -12,11 +12,11 @@
 
 <!-- PAPERS:START -->
 
-共 **730** 篇去重论文，均已关联会议或期刊发表记录。
+共 **731** 篇去重论文，均已关联会议或期刊发表记录。
 
 按会议、期刊分组，组内按年份倒序；MPC / TEE 为方向标签。已发表论文附带的 arXiv / ePrint 链接作为全文入口保留。
 
-**会议与期刊**：[CRYPTO（75）](#venue-crypto) · [EUROCRYPT（74）](#venue-eurocrypt) · [ASIACRYPT（46）](#venue-asiacrypt) · [TCC（64）](#venue-tcc) · [PKC（15）](#venue-pkc) · [Journal of Cryptology（30）](#venue-journal-of-cryptology) · [TCHES（11）](#venue-tches) · [IEEE S&amp;P（43）](#venue-ieee-s-p) · [ACM CCS（47）](#venue-acm-ccs) · [USENIX Security（74）](#venue-usenix-security) · [NDSS（25）](#venue-ndss) · [PoPETs（34）](#venue-popets) · [TIFS（56）](#venue-tifs) · [TDSC（57）](#venue-tdsc) · [OSDI（5）](#venue-osdi) · [SOSP（2）](#venue-sosp) · [EuroSys（8）](#venue-eurosys) · [NSDI（2）](#venue-nsdi) · [ISCA（7）](#venue-isca) · [MICRO（5）](#venue-micro) · [HPCA（3）](#venue-hpca) · [ASPLOS（11）](#venue-asplos) · [SIGMOD（3）](#venue-sigmod) · [PACMMOD / SIGMOD（3）](#venue-pacmmod-sigmod) · [PVLDB（6）](#venue-pvldb) · [ICDE（3）](#venue-icde) · [TPDS（3）](#venue-tpds) · [FOCS（4）](#venue-focs) · [STOC（4）](#venue-stoc) · [ICML（4）](#venue-icml) · [NeurIPS（4）](#venue-neurips) · [ICLR（2）](#venue-iclr)
+**会议与期刊**：[CRYPTO（75）](#venue-crypto) · [EUROCRYPT（74）](#venue-eurocrypt) · [ASIACRYPT（46）](#venue-asiacrypt) · [TCC（64）](#venue-tcc) · [PKC（15）](#venue-pkc) · [Journal of Cryptology（30）](#venue-journal-of-cryptology) · [TCHES（11）](#venue-tches) · [IEEE S&amp;P（43）](#venue-ieee-s-p) · [ACM CCS（47）](#venue-acm-ccs) · [USENIX Security（74）](#venue-usenix-security) · [NDSS（25）](#venue-ndss) · [PoPETs（34）](#venue-popets) · [TIFS（57）](#venue-tifs) · [TDSC（57）](#venue-tdsc) · [OSDI（5）](#venue-osdi) · [SOSP（2）](#venue-sosp) · [EuroSys（8）](#venue-eurosys) · [NSDI（2）](#venue-nsdi) · [ISCA（7）](#venue-isca) · [MICRO（5）](#venue-micro) · [HPCA（3）](#venue-hpca) · [ASPLOS（11）](#venue-asplos) · [SIGMOD（3）](#venue-sigmod) · [PACMMOD / SIGMOD（3）](#venue-pacmmod-sigmod) · [PVLDB（6）](#venue-pvldb) · [ICDE（3）](#venue-icde) · [TPDS（3）](#venue-tpds) · [FOCS（4）](#venue-focs) · [STOC（4）](#venue-stoc) · [ICML（4）](#venue-icml) · [NeurIPS（4）](#venue-neurips) · [ICLR（2）](#venue-iclr)
 
 <a id="venue-crypto"></a>
 
@@ -642,7 +642,7 @@
 
 <a id="venue-tifs"></a>
 
-## TIFS（56）
+## TIFS（57）
 
 | 论文标题 | 会议 / 期刊 / 来源 | 年份 | 方向 | 资源链接 |
 |---|---|---|---|---|
@@ -652,6 +652,7 @@
 | Secure Computation Over Gaussian Multiple-Access Wiretap Channels With Feedback. | TIFS | 2026 | MPC | [论文](https://doi.org/10.1109/TIFS.2026.3715114) |
 | Secret Sharing Schemes From Correlated Random Variables and Rate-Limited Public Communication. | TIFS | 2026 | MPC | [论文](https://doi.org/10.1109/TIFS.2026.3657030) · [arXiv](https://arxiv.org/abs/2505.04076) |
 | Publicly Verifiable Homomorphic Secret Sharing With Context and Result Hiding. | TIFS | 2026 | MPC | [论文](https://doi.org/10.1109/TIFS.2026.3744639) |
+| Privacy-Preserving Key Protection and Authentication Using Secure Dynamic-Coalition Proactive Secret Sharing Scheme. | TIFS | 2026 | MPC | [论文](https://doi.org/10.1109/TIFS.2026.3757608) |
 | Practical Private Set Operation via Secret Sharing for Lightweight Clients. | TIFS | 2026 | MPC | [论文](https://doi.org/10.1109/TIFS.2026.3684841) |
 | Optimal Access Structure Partition Methods for Image Secret Sharing. | TIFS | 2026 | MPC | [论文](https://doi.org/10.1109/TIFS.2025.3645631) |
 | On the Attribute Hiding Security of Privacy Preserving Secret-Sharing-Based Outsourced Decision Tree Classification. | TIFS | 2026 | MPC | [论文](https://doi.org/10.1109/TIFS.2026.3714143) |
