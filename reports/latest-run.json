@@ -1,8 +1,10 @@
 {
   "backfill": false,
-  "enrichment_errors": [],
+  "enrichment_errors": [
+    "Crossref 10.13154/tches.v2020.i1.321-347: SourceError"
+  ],
   "failed_sources": [],
-  "pending": 1,
+  "pending": 0,
   "publication_only": true,
   "refresh": false,
   "sources": {
@@ -13,11 +15,11 @@
     "dblp": {
       "baseline": false,
       "matched": 735,
-      "new": 1,
+      "new": 0,
       "received": 997,
-      "since": "2026-12-13",
+      "since": "2026-12-14",
       "status": "ok",
-      "until": "2026-12-17"
+      "until": "2026-12-18"
     },
     "eprint": {
       "message": "仅收录正式发表论文；预印本独立抓取已关闭",
@@ -25,6 +27,6 @@
     }
   },
   "start_year": 2020,
-  "started_at": "2026-12-17T07:21:04+00:00",
+  "started_at": "2026-12-18T06:41:11+00:00",
   "total_papers": 731
 }
