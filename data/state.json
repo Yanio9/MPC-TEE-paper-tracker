@@ -1,17 +1,5 @@
 {
-  "pending": [
-    "349588915a271658c255",
-    "3ad2e5331937ff16822d",
-    "4d0dac6fcb5abcabb51c",
-    "6c7845857483cf80f9be",
-    "7f419e6f53b10e508030",
-    "81bc180690215b234cb2",
-    "8cf9337544cdacfba5f0",
-    "92aa0472a62bbb0f48a6",
-    "b1482b3d4dc566729606",
-    "be82d1aa49c644e8df57",
-    "cbdb82b81857912cce44"
-  ],
+  "pending": [],
   "schema_version": 1,
   "sources": {
     "dblp": {
