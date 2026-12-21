@@ -12,11 +12,11 @@
 
 <!-- PAPERS:START -->
 
-共 **731** 篇去重论文，均已关联会议或期刊发表记录。
+共 **742** 篇去重论文，均已关联会议或期刊发表记录。
 
 按会议、期刊分组，组内按年份倒序；MPC / TEE 为方向标签。已发表论文附带的 arXiv / ePrint 链接作为全文入口保留。
 
-**会议与期刊**：[CRYPTO（75）](#venue-crypto) · [EUROCRYPT（74）](#venue-eurocrypt) · [ASIACRYPT（46）](#venue-asiacrypt) · [TCC（64）](#venue-tcc) · [PKC（15）](#venue-pkc) · [Journal of Cryptology（30）](#venue-journal-of-cryptology) · [TCHES（11）](#venue-tches) · [IEEE S&amp;P（43）](#venue-ieee-s-p) · [ACM CCS（47）](#venue-acm-ccs) · [USENIX Security（74）](#venue-usenix-security) · [NDSS（25）](#venue-ndss) · [PoPETs（34）](#venue-popets) · [TIFS（57）](#venue-tifs) · [TDSC（57）](#venue-tdsc) · [OSDI（5）](#venue-osdi) · [SOSP（2）](#venue-sosp) · [EuroSys（8）](#venue-eurosys) · [NSDI（2）](#venue-nsdi) · [ISCA（7）](#venue-isca) · [MICRO（5）](#venue-micro) · [HPCA（3）](#venue-hpca) · [ASPLOS（11）](#venue-asplos) · [SIGMOD（3）](#venue-sigmod) · [PACMMOD / SIGMOD（3）](#venue-pacmmod-sigmod) · [PVLDB（6）](#venue-pvldb) · [ICDE（3）](#venue-icde) · [TPDS（3）](#venue-tpds) · [FOCS（4）](#venue-focs) · [STOC（4）](#venue-stoc) · [ICML（4）](#venue-icml) · [NeurIPS（4）](#venue-neurips) · [ICLR（2）](#venue-iclr)
+**会议与期刊**：[CRYPTO（75）](#venue-crypto) · [EUROCRYPT（74）](#venue-eurocrypt) · [ASIACRYPT（57）](#venue-asiacrypt) · [TCC（64）](#venue-tcc) · [PKC（15）](#venue-pkc) · [Journal of Cryptology（30）](#venue-journal-of-cryptology) · [TCHES（11）](#venue-tches) · [IEEE S&amp;P（43）](#venue-ieee-s-p) · [ACM CCS（47）](#venue-acm-ccs) · [USENIX Security（74）](#venue-usenix-security) · [NDSS（25）](#venue-ndss) · [PoPETs（34）](#venue-popets) · [TIFS（57）](#venue-tifs) · [TDSC（57）](#venue-tdsc) · [OSDI（5）](#venue-osdi) · [SOSP（2）](#venue-sosp) · [EuroSys（8）](#venue-eurosys) · [NSDI（2）](#venue-nsdi) · [ISCA（7）](#venue-isca) · [MICRO（5）](#venue-micro) · [HPCA（3）](#venue-hpca) · [ASPLOS（11）](#venue-asplos) · [SIGMOD（3）](#venue-sigmod) · [PACMMOD / SIGMOD（3）](#venue-pacmmod-sigmod) · [PVLDB（6）](#venue-pvldb) · [ICDE（3）](#venue-icde) · [TPDS（3）](#venue-tpds) · [FOCS（4）](#venue-focs) · [STOC（4）](#venue-stoc) · [ICML（4）](#venue-icml) · [NeurIPS（4）](#venue-neurips) · [ICLR（2）](#venue-iclr)
 
 <a id="venue-crypto"></a>
 
@@ -183,10 +183,21 @@
 
 <a id="venue-asiacrypt"></a>
 
-## ASIACRYPT（46）
+## ASIACRYPT（57）
 
 | 论文标题 | 会议 / 期刊 / 来源 | 年份 | 方向 | 资源链接 |
 |---|---|---|---|---|
+| Verifiable Weighted Secret Sharing Based on Chinese Remainder Theorem. | ASIACRYPT | 2027 | MPC | [论文](https://doi.org/10.1007/978-3-032-45186-6_19) |
+| Scale, Round, Break: Simple Leakage Attacks on Secret Sharing Schemes. | ASIACRYPT | 2027 | MPC | [论文](https://doi.org/10.1007/978-3-032-45186-6_10) |
+| Scalable Secure Multiparty Computation with Perfect Security from Preprocessing. | ASIACRYPT | 2027 | MPC | [论文](https://doi.org/10.1007/978-3-032-45166-8_13) |
+| Proactive Secret Sharing Without Erasures. | ASIACRYPT | 2027 | MPC | [论文](https://doi.org/10.1007/978-3-032-45186-6_17) |
+| On the Security of MPC-in-the-Head Signatures with Correlated GGM Trees. | ASIACRYPT | 2027 | MPC | [论文](https://doi.org/10.1007/978-3-032-45179-8_1) |
+| On the (Im)possibility of Asynchronous Proactive Secret Sharing. | ASIACRYPT | 2027 | MPC | [论文](https://doi.org/10.1007/978-3-032-45186-6_16) |
+| Information-Theoretic Strong Traceable Secret Sharing Schemes. | ASIACRYPT | 2027 | MPC | [论文](https://doi.org/10.1007/978-3-032-45186-6_20) |
+| Honest Majority MPC Achieving GOD with O(\|C\|) Communication From Pairwise Random OLE Correlations. | ASIACRYPT | 2027 | MPC | [论文](https://doi.org/10.1007/978-3-032-45166-8_14) |
+| HE-Based On-the-Fly MPC, Revisited: Universal Composability, Approximate and Imperfect Computation, Circuit Privacy. | ASIACRYPT | 2027 | MPC | [论文](https://doi.org/10.1007/978-3-032-45169-9_12) |
+| Extendable Weighted Evolving Threshold Secret Sharing Schemes over Polynomial Quotient Rings. | ASIACRYPT | 2027 | MPC | [论文](https://doi.org/10.1007/978-3-032-45186-6_21) |
+| Efficient Laconic Oblivious Transfer with Malicious Security. | ASIACRYPT | 2027 | MPC | [论文](https://doi.org/10.1007/978-3-032-45166-8_18) |
 | Towards Scalable YOSO MPC via Packed Secret-Sharing. | ASIACRYPT | 2026 | MPC | [论文](https://doi.org/10.1007/978-981-95-5116-3_3) · [ePrint](https://eprint.iacr.org/2025/635) |
 | Threshold Homomorphic Secret Sharing: Definitions and Constructions. | ASIACRYPT | 2026 | MPC | [论文](https://doi.org/10.1007/978-981-95-5119-4_18) |
 | Taming Adaptive Security and New Access Structures in Evolving Secret Sharing. | ASIACRYPT | 2026 | MPC | [论文](https://doi.org/10.1007/978-981-95-5125-5_3) |
